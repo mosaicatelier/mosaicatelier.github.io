@@ -11,7 +11,8 @@
 <meta property="og:title" content="Mosaic Atelier — Creative Digital Studio">
 <meta property="og:description" content="A creative studio crafting thoughtful digital resources for ideas, stories, and presentations.">
 <meta property="og:url" content="https://mosaicatelier.github.io/">
-<meta property="og:image" content="https://mosaicatelier.github.io/assets/arch-emblem.svg">
+<meta property="og:image" content="https://mosaicatelier.github.io/assets/arch-emblem.png">
+<meta property="og:image:alt" content="Mosaic Atelier arch emblem with an MA monogram">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -80,8 +81,9 @@
     color:rgba(234,217,195,.7);
   }
   .hero-mark img{
-    width:min(100%,270px);margin-inline:auto;
-    filter:drop-shadow(0 18px 34px rgba(0,0,0,.28));
+    width:min(100%,232px);margin-inline:auto;
+    /* the emblem's navy mortar is transparent, so it meets the header navy
+       edge to edge — a drop shadow would ring every tile, so there is none */
   }
 
   .links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
@@ -242,7 +244,7 @@
       </ul>
     </div>
     <div class="hero-mark">
-      <img src="assets/arch-emblem.svg" alt="Mosaic Atelier arch emblem in navy, terracotta, mustard and sage" width="240" height="270">
+      <img src="assets/arch-emblem.png" alt="Mosaic Atelier arch emblem in terracotta, mustard, sage and cream, with an MA monogram" width="480" height="658">
     </div>
   </div>
 </header>
@@ -274,7 +276,7 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="foot-mark">
-      <img src="assets/arch-emblem.svg" alt="" aria-hidden="true" width="30" height="34">
+      <img src="assets/arch-emblem.png" alt="" aria-hidden="true" width="30" height="41">
       <span>Mosaic Atelier</span>
     </div>
     <ul class="foot-links">
@@ -341,7 +343,7 @@
     } else {
       thumb.classList.add('thumb--empty');
       var mark = el('img');
-      mark.src = 'assets/arch-emblem.svg';
+      mark.src = 'assets/arch-emblem.png';
       mark.alt = '';
       mark.setAttribute('aria-hidden', 'true');
       mark.loading = 'lazy';
