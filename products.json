@@ -1,0 +1,310 @@
+{
+  "updated": "2026-12-10",
+  "currency": "USD",
+  "categories": ["All", "Planners & Notion", "PPT & Brand Kits", "Stickers & Cards", "Freebies"],
+  "products": [
+    {
+      "id": "autumn-heritage-reading-journal",
+      "title": "Autumn Heritage — 2027 Reading & Reflection Journal",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "Digital & print · GoodNotes",
+      "desc": "A 2027 reading and reflection journal with review spreads, reading lists and quiet note pages.",
+      "thumbnail": "assets/thumbs/p20.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/AXIBn" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4635529215/2027-reading-journal-goodnotes" },
+        { "label": "Instagram", "url": "https://www.instagram.com/p/DgsxfyOJEJx/" }
+      ]
+    },
+    {
+      "id": "2027-new-year-reset-kit",
+      "title": "The 2027 New Year Reset Kit",
+      "category": "Planners & Notion",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "PDF · A4 & US Letter",
+      "desc": "A 16-page kit for a calmer start to 2027 — reflection, goal setting, habit tracker and a monthly review.",
+      "thumbnail": "assets/thumbs/p18.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/t6sLO" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633877196/2027-new-year-reset-kit-printable-year" }
+      ]
+    },
+    {
+      "id": "minhwa-free-taster",
+      "title": "Minhwa Animals — FREE Taster Pack",
+      "category": "Freebies",
+      "price": "Free",
+      "priceValue": 0,
+      "meta": "3 transparent PNGs",
+      "desc": "Three hand-finished Korean folk-art animals to try, with the full 21-sticker pack linked inside.",
+      "thumbnail": "assets/thumbs/p19.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/qs0oB" }
+      ]
+    },
+    {
+      "id": "minhwa-folk-art-animals",
+      "title": "Korean Minhwa Folk Art Animals — 21 Stickers",
+      "category": "Stickers & Cards",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "21 transparent PNGs",
+      "desc": "Tiger, haetae, moon rabbit and the ten symbols of long life, drawn in the Korean minhwa manner.",
+      "thumbnail": "assets/thumbs/p17.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/k3nMe" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633363443" }
+      ]
+    },
+    {
+      "id": "2027-soft-reset-bundle",
+      "title": "2027 Soft Reset — K-Aesthetic Mega Bundle",
+      "category": "Planners & Notion",
+      "price": "US$19.90",
+      "priceValue": 19.9,
+      "meta": "5 PDFs · 45 stickers · workbook",
+      "desc": "Five 2027 PDFs, 45 stickers and a 12-page workbook, gathered into one K-aesthetic bundle.",
+      "thumbnail": "assets/thumbs/p16.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/O360c" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633205371/2027-digital-planner-bundle-goodnotes" }
+      ]
+    },
+    {
+      "id": "2027-habit-focus-reset",
+      "title": "The 2027 Habit & Focus Reset Planner",
+      "category": "Planners & Notion",
+      "price": "US$8.90",
+      "priceValue": 8.9,
+      "meta": "PDF · A4 & US Letter",
+      "desc": "A 32-page habit and focus planner for 2027, with monthly spreads, trackers and review pages.",
+      "thumbnail": "assets/thumbs/p15.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/3ckyG" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633207446/2027-habit-tracker-printable-monthly" }
+      ]
+    },
+    {
+      "id": "hangul-study-mood-tracker",
+      "title": "Hangul Study & Daily Mood Tracker Pack",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "PDF · A4 & US Letter",
+      "desc": "Hangul study sheets and a daily mood tracker in one pack, 25 pages each in A4 and US Letter.",
+      "thumbnail": "assets/thumbs/p14.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/rdmKD" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633203698/hangul-study-printable-pack-korean" }
+      ]
+    },
+    {
+      "id": "k-culture-stickers",
+      "title": "Korean Aesthetic K-Culture Digital Stickers",
+      "category": "Stickers & Cards",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "33 transparent PNGs",
+      "desc": "Thirty-three stickers of Korean tradition, Seoul and K-pop, and the street snacks in between.",
+      "thumbnail": "assets/thumbs/p13.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/Fd79r" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4632551847" }
+      ]
+    },
+    {
+      "id": "brand-starter-kit",
+      "title": "Small Business Brand Starter Kit",
+      "category": "PPT & Brand Kits",
+      "price": "US$19.90",
+      "priceValue": 19.9,
+      "meta": "7-page guide · social kit",
+      "desc": "A brand guidebook, three social backgrounds, brand worksheets and an HTML email signature.",
+      "thumbnail": "assets/thumbs/p12.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/sXSvy" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4632450412" }
+      ]
+    },
+    {
+      "id": "2027-scandinavian-calendar",
+      "title": "2027 Minimal Scandinavian Monthly Calendar",
+      "category": "Planners & Notion",
+      "price": "US$5.90",
+      "priceValue": 5.9,
+      "meta": "PDF · A4 & US Letter",
+      "desc": "Twelve minimal monthly calendars for 2027, printed quietly in A4 and US Letter.",
+      "thumbnail": "assets/thumbs/p11.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/6IZrB" }
+      ]
+    },
+    {
+      "id": "2027-goodnotes-planner",
+      "title": "2027 GoodNotes Hyperlinked Digital Planner",
+      "category": "Planners & Notion",
+      "price": "US$12.90",
+      "priceValue": 12.9,
+      "meta": "GoodNotes · 75 pages",
+      "desc": "A hyperlinked 2027 planner for GoodNotes, with twelve sticker sheets alongside it.",
+      "thumbnail": "assets/thumbs/p10.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/fE8mL" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4632446951" }
+      ]
+    },
+    {
+      "id": "freelancer-notion-hub",
+      "title": "Freelancer & Solopreneur All-in-One Notion Hub",
+      "category": "Planners & Notion",
+      "price": "US$14.90",
+      "priceValue": 14.9,
+      "meta": "Notion template",
+      "desc": "CRM, projects, tasks and invoices in one Notion workspace, built for a studio of one.",
+      "thumbnail": "assets/thumbs/p09.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/WyflL" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4632501043" }
+      ]
+    },
+    {
+      "id": "monthly-budget-planner",
+      "title": "Monthly Budget Planner — 5-Tab Spreadsheet",
+      "category": "Planners & Notion",
+      "price": "US$6.90",
+      "priceValue": 6.9,
+      "meta": "Excel & Google Sheets",
+      "desc": "An automated five-tab budget spreadsheet that adds up as you fill it in.",
+      "thumbnail": "assets/thumbs/p07.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/LHDVj" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633307084/monthly-budget-planner-spreadsheet-5-tab" }
+      ]
+    },
+    {
+      "id": "arch-postcards",
+      "title": "Winter & Botanical Arch Postcards",
+      "category": "Stickers & Cards",
+      "price": "from US$3.90",
+      "priceValue": 3.9,
+      "meta": "2 designs · 5×7 · 300 DPI",
+      "desc": "Two arch-shaped postcards — a winter window and a botanical vase — ready to print at 5×7.",
+      "thumbnail": "assets/thumbs/p08.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/ns46g" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4632456172" }
+      ]
+    },
+    {
+      "id": "undated-weekly-planner",
+      "title": "Undated Weekly Planner — 8 Layouts",
+      "category": "Planners & Notion",
+      "price": "US$4.90",
+      "priceValue": 4.9,
+      "meta": "PDF · A4 & US Letter",
+      "desc": "Eight undated weekly layouts — time-blocked, lined and free — for any week of the year.",
+      "thumbnail": "assets/thumbs/p06.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/w2cgS" }
+      ]
+    },
+    {
+      "id": "freelancer-business-kit",
+      "title": "Freelancer Business Kit — 24 Slides",
+      "category": "PPT & Brand Kits",
+      "price": "US$14.90",
+      "priceValue": 14.9,
+      "meta": "PPTX · 24 slides",
+      "desc": "Services, portfolio, pricing and proposals in one minimal, editable 24-slide set.",
+      "thumbnail": "assets/thumbs/p05.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/AeUoK" }
+      ]
+    },
+    {
+      "id": "business-proposal-template",
+      "title": "Business Proposal Template — 24 Slides",
+      "category": "PPT & Brand Kits",
+      "price": "US$14.90",
+      "priceValue": 14.9,
+      "meta": "PPTX · 24 slides",
+      "desc": "A modern proposal deck that walks a client from the brief to the fee, calmly.",
+      "thumbnail": "assets/thumbs/p04.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/cUSiD" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633309630/business-proposal-template-24-slide" }
+      ]
+    },
+    {
+      "id": "saekdong-pastel-presentation",
+      "title": "Korean Saekdong Pastel Presentation Template",
+      "category": "PPT & Brand Kits",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "PPTX · 12 slides",
+      "desc": "Twelve slides in saekdong-inspired pastels — traditional colour, quietly arranged.",
+      "thumbnail": "assets/thumbs/p03.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/PsznN" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633312816/korean-saekdong-pastel-presentation" }
+      ]
+    },
+    {
+      "id": "minimal-presentation-template",
+      "title": "Minimal Editorial Presentation Template",
+      "category": "PPT & Brand Kits",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "PPTX · 12 slides",
+      "desc": "Twelve minimal, editorial slides for business and portfolio stories.",
+      "thumbnail": "assets/thumbs/p02.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/ADPNb" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4633311826/minimal-presentation-template-12-slide" }
+      ]
+    },
+    {
+      "id": "korean-christmas-postcards",
+      "title": "Korean Winter Christmas Postcard Set",
+      "category": "Stickers & Cards",
+      "price": "from US$4.90",
+      "priceValue": 4.9,
+      "meta": "3 designs · PNG & print PDF",
+      "desc": "A hanok at night, magpies on a pine, and lanterns by Namsan — three postcards for winter.",
+      "thumbnail": "assets/thumbs/p01.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/C6sgE" },
+        { "label": "Etsy", "url": "https://www.etsy.com/listing/4632529611" }
+      ]
+    },
+    {
+      "id": "tool-mosaic-cuts",
+      "title": "Mosaic Cuts — Free Writing Tool",
+      "category": "Freebies",
+      "price": "Free",
+      "priceValue": 0,
+      "meta": "Browser tool · no sign-in",
+      "desc": "Paste a paragraph and cut it into posts for each social channel, one tap to copy.",
+      "thumbnail": null,
+      "links": [
+        { "label": "Open tool", "url": "https://mosaicatelier.github.io/mosaic-cuts/" }
+      ]
+    },
+    {
+      "id": "tool-mood-colour-translator",
+      "title": "Mood Colour Translator — Free Tool",
+      "category": "Freebies",
+      "price": "Free",
+      "priceValue": 0,
+      "meta": "Browser tool · no sign-in",
+      "desc": "Turn a mood into a five-colour palette, save it as a PNG and copy the brief in one go.",
+      "thumbnail": null,
+      "links": [
+        { "label": "Open tool", "url": "https://mosaicatelier.github.io/mosaic-cuts/mood/" }
+      ]
+    }
+  ]
+}
