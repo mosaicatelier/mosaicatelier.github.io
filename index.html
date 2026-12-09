@@ -135,11 +135,13 @@
   .card:hover{transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(17,31,47,.55);border-color:rgba(17,31,47,.24)}
   .card[hidden]{display:none}
   .thumb{
-    position:relative;display:block;background:#fff;
+    position:relative;background:#fff;
     aspect-ratio:4/3;border-bottom:1px solid var(--line);
   }
+  .thumb-link{display:block;height:100%}
   .thumb img{width:100%;height:100%;object-fit:contain}
-  .thumb--empty{background:linear-gradient(160deg,#FBF6EE,#F1E5D4);display:flex;align-items:center;justify-content:center}
+  .thumb--empty{background:linear-gradient(160deg,#FBF6EE,#F1E5D4)}
+  .thumb--empty .thumb-link{display:flex;align-items:center;justify-content:center}
   .thumb--empty img{width:44%;height:auto;opacity:.26}
   .badge{
     position:absolute;top:12px;left:12px;z-index:2;
@@ -253,9 +255,9 @@
         <p>Planners, brand kits, stickers and free tools · newest first</p>
       </div>
 
-      <div class="filters" id="filters" aria-label="Filter the collection"></div>
+      <div class="filters" id="filters" role="group" aria-label="Filter the collection"></div>
 
-      <div class="grid" id="grid" aria-live="polite">
+      <div class="grid" id="grid">
         <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
       </div>
 
@@ -264,7 +266,7 @@
           <a href="https://payhip.com/MosaicAtelier">Payhip shop</a> and
           <a href="https://mosaicatelierdigital.etsy.com">Etsy</a>.</p>
       </noscript>
-      <p class="status" id="status" hidden></p>
+      <p class="status" id="status" role="status" hidden></p>
     </div>
   </section>
 </main>
@@ -321,8 +323,12 @@
     art.setAttribute('data-category', p.category);
 
     var thumbHref = (p.links && p.links[0]) ? p.links[0].url : null;
-    var thumb = thumbHref ? el('a', 'thumb') : el('div', 'thumb');
-    if (thumb.tagName === 'A') { thumb.href = thumbHref; thumb.target = '_blank'; thumb.rel = 'noopener'; }
+    var thumb = el('div', 'thumb');
+    var link = el('a', 'thumb-link');
+    link.href = thumbHref || '#';
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.setAttribute('aria-label', p.title + (thumbHref ? ' — open listing' : ''));
 
     if (p.thumbnail) {
       var img = el('img');
@@ -331,7 +337,7 @@
       img.loading = 'lazy';
       img.decoding = 'async';
       img.width = 600; img.height = 450;
-      thumb.appendChild(img);
+      link.appendChild(img);
     } else {
       thumb.classList.add('thumb--empty');
       var mark = el('img');
@@ -339,8 +345,9 @@
       mark.alt = '';
       mark.setAttribute('aria-hidden', 'true');
       mark.loading = 'lazy';
-      thumb.appendChild(mark);
+      link.appendChild(mark);
     }
+    thumb.appendChild(link);
 
     var isFree = p.priceValue === 0;
     var badge = el('span', 'badge' + (isFree ? ' badge--free' : ''), p.price);
@@ -416,7 +423,9 @@
       buildFilters(products, data.categories || [ALL]);
       if (data.updated) {
         var head = document.querySelector('.section-head p');
-        if (head) head.textContent = head.textContent.split(' · ')[0] + ' · updated ' + data.updated;
+        var when = new Date(data.updated + 'T00:00:00Z');
+        var label = isNaN(when) ? data.updated : when.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+        if (head) head.textContent = 'Newest first · updated ' + label;
       }
     })
     .catch(function (err) {
