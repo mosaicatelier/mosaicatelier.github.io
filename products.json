@@ -296,19 +296,6 @@
       ]
     },
     {
-      "id": "tool-mosaic-cuts",
-      "title": "Mosaic Cuts — Free Writing Tool",
-      "category": "Freebies",
-      "price": "Free",
-      "priceValue": 0,
-      "meta": "Browser tool · no sign-in",
-      "desc": "Paste a paragraph and cut it into posts for each social channel, one tap to copy.",
-      "thumbnail": null,
-      "links": [
-        { "label": "Open tool", "url": "https://mosaicatelier.github.io/mosaic-cuts/" }
-      ]
-    },
-    {
       "id": "tool-mood-colour-translator",
       "title": "Mood Colour Translator — Free Tool",
       "category": "Freebies",
