@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "currency": "USD",
   "categories": ["All", "Planners & Notion", "PPT & Brand Kits", "Stickers & Cards", "Freebies"],
   "products": [
+    {
+      "id": "royal-ink-brass-2027-workbook",
+      "title": "Royal Ink & Brass — 2027 Goal & Life Vision Workbook",
+      "category": "Planners & Notion",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "PDF · A4 & US Letter",
+      "desc": "A 25-page goal and life vision workbook for 2027 — life pillars audit and wheel, vision statement, three annual goals, quarterly plans and a year-end review.",
+      "thumbnail": "assets/thumbs/p21.jpg",
+      "links": [
+        { "label": "Payhip", "url": "https://payhip.com/b/ELYZ6" },
+        { "label": "Instagram", "url": "https://www.instagram.com/p/Dgx5ltgE1P1/" }
+      ]
+    },
     {
       "id": "autumn-heritage-reading-journal",
       "title": "Autumn Heritage — 2027 Reading & Reflection Journal",
