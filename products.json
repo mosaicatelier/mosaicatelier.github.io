@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "currency": "USD",
   "categories": ["All", "Planners & Notion", "PPT & Brand Kits", "Stickers & Cards", "Freebies"],
   "products": [
+    {
+      "id": "freelancer-irregular-income-tax-tracker",
+      "title": "Freelancer Irregular Income & Tax Reserve Tracker",
+      "category": "Planners & Notion",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "Excel & Google Sheets · 5 tabs",
+      "desc": "A five-tab workbook that splits every payment into tax reserve, buffer and what is yours, with an invoice tracker, a deduction log and a dashboard that shows the year month by month.",
+      "thumbnail": "assets/thumbs/p22.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/cv5Mx"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dg1mVVIkw72/"
+        }
+      ]
+    },
     {
       "id": "royal-ink-brass-2027-workbook",
       "title": "Royal Ink & Brass — 2027 Goal & Life Vision Workbook",
