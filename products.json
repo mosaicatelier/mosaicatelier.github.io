@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,30 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "seoul-busan-travel-planner-2027",
+      "title": "Seoul & Busan Local Travel Planner (2027) — Neighbourhood Guide, KTX & Itinerary Kit",
+      "category": "Planners & Notion",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "24 pages · GoodNotes + A4 & US Letter",
+      "desc": "A twenty-four page local travel planner for the Seoul–Busan trip: six neighbourhood walks with routes and timings, the KTX move with real fares and both stations, T-money and four apps, twelve Korean phrase cards, an itinerary grid, day pages, budget, packing and bookings. Hyperlinked GoodNotes tabs, plus print-ready A4 and US Letter.",
+      "thumbnail": "assets/thumbs/p25.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/a9OlJ"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dg5YvIMk12H/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785740941665/"
+        }
+      ]
+    },
     {
       "id": "k-beauty-skin-journal-2027",
       "title": "The Skin Journal — K-Beauty Skincare Routine & Skin Diary (2027)",
