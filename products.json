@@ -10,6 +10,30 @@
   ],
   "products": [
     {
+      "id": "k-beauty-skin-journal-2027",
+      "title": "The Skin Journal — K-Beauty Skincare Routine & Skin Diary (2027)",
+      "category": "Planners & Notion",
+      "price": "US$8.90",
+      "priceValue": 8.9,
+      "meta": "26 pages · GoodNotes + A4 & US Letter",
+      "desc": "A twenty-six page K-beauty skincare journal: layer order guide, AM and PM routine builders, ingredient compatibility chart, patch test log, four weekly diary pages, trigger tracker, shelf and PAO log, empties log and monthly reviews. Hyperlinked GoodNotes tabs, plus print-ready A4 and US Letter.",
+      "thumbnail": "assets/thumbs/p24.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/167VG"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dg4iA7oHX1s/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785740913703/"
+        }
+      ]
+    },
+    {
       "id": "korean-symbol-oracle-deck-2027",
       "title": "Korean Symbol Daily Reflection & Oracle Deck — 36 Printable Cards & Guidebook",
       "category": "Stickers & Cards",
