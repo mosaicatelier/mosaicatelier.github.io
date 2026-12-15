@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "currency": "USD",
   "categories": [
     "All",
@@ -334,6 +334,18 @@
         {
           "label": "Payhip",
           "url": "https://payhip.com/b/6IZrB"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4641108215"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DgeHy2cpPiH/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741094070/"
         }
       ]
     },
