@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "small-shop-inventory-tracker",
+      "title": "Small Shop Inventory & Order Tracker — 5-Tab Excel & Google Sheets Spreadsheet (SKU, Restock & Stock Log)",
+      "category": "Planners & Notion",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "5 tabs · Excel & Google Sheets · 1,450+ formulas",
+      "desc": "Five linked tabs for a one-person shop: a dashboard of stock value, low-stock count and this month's net; an inventory list with cost, price, margin and reorder point; an order log that pulls the product and price from the SKU; a restock tab that works out what to buy from 30-day sell-through, lead time and minimum order; and a supplier list. Excel and Google Sheets, no macros.",
+      "thumbnail": "assets/thumbs/p26.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/V5jFh"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4642806721/inventory-tracker-spreadsheet-small-shop"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DhD6B6oE6OP/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741265975/"
+        }
+      ]
+    },
     {
       "id": "seoul-busan-travel-planner-2027",
       "title": "Seoul & Busan Local Travel Planner (2027) — Neighbourhood Guide, KTX & Itinerary Kit",
