@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "subscription-recurring-bills-tracker-2027",
+      "title": "Subscription & Recurring Bills Tracker (2027) — 5-Tab Excel & Google Sheets Spreadsheet (Renewal Calendar & Money-Leak Audit)",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "5 tabs · Excel & Google Sheets · 1,000+ formulas",
+      "desc": "Five connected tabs for every recurring bill: a dashboard of monthly and annual spend with the To Cancel saving waiting; an active subscription list that converts weekly, monthly, quarterly and annual charges to the same units; a 12-month renewal calendar built from your own renewal dates; a cancellation and savings log; and a setup tab. Excel and Google Sheets, no macros.",
+      "thumbnail": "assets/thumbs/p27.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/xyEdg"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4644941708/subscription-tracker-spreadsheet"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DhLpx-2nc9b/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741431157/"
+        }
+      ]
+    },
     {
       "id": "small-shop-inventory-tracker",
       "title": "Small Shop Inventory & Order Tracker — 5-Tab Excel & Google Sheets Spreadsheet (SKU, Restock & Stock Log)",
