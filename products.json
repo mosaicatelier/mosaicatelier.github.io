@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "debt-payoff-savings-tracker-2027",
+      "title": "2027 Debt Payoff & Savings Goal Tracker — 5-Tab Excel & Google Sheets Spreadsheet (Snowball & Avalanche, Savings Goals)",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "5 tabs · Excel & Google Sheets · 540+ formulas",
+      "desc": "Five connected tabs for clearing debt and saving towards a goal: a dashboard of total debt, paid off, remaining balance, projected debt-free date and goal progress with two charts; a debt list with Snowball and Avalanche ranks and an estimated payoff date; a payment log that splits principal and interest; savings goals with progress and monthly needed; and a start-here tab. Excel and Google Sheets, no macros.",
+      "thumbnail": "assets/thumbs/p28.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/ze4rR"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4646458245/debt-payoff-savings-goal-tracker-2027"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DhQ0S7UEj5v/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741533180/"
+        }
+      ]
+    },
     {
       "id": "subscription-recurring-bills-tracker-2027",
       "title": "Subscription & Recurring Bills Tracker (2027) — 5-Tab Excel & Google Sheets Spreadsheet (Renewal Calendar & Money-Leak Audit)",
