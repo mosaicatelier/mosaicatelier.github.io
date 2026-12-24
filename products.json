@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "content-calendar-social-media-planner-2027",
+      "title": "2027 Content Calendar & Social Media Planner — 5-Tab Excel & Google Sheets Spreadsheet (Post Planner, Analytics Tracker & Hashtag Bank)",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "5 tabs · Excel & Google Sheets · 551 formulas",
+      "desc": "Five connected tabs for planning a month of posts: a dashboard of posts planned and published, total reach, average engagement rate and two charts; a live month calendar for any month of the year; a 40-post content planner with platform, pillar, format, status and hashtag sets; a post tracker that works out engagements, engagement rate and save rate for every post; and a setup and hashtag bank tab with 8 pillars, 8 platforms and three copy-ready hashtag sets. Excel and Google Sheets, no macros.",
+      "thumbnail": "assets/thumbs/p29.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/jqQOv"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4647931240/2027-content-calendar-social-media"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DhV9N4zmT9L/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741633841/"
+        }
+      ]
+    },
     {
       "id": "debt-payoff-savings-tracker-2027",
       "title": "2027 Debt Payoff & Savings Goal Tracker — 5-Tab Excel & Google Sheets Spreadsheet (Snowball & Avalanche, Savings Goals)",
