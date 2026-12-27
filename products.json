@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "job-application-interview-tracker-2027",
+      "title": "Job Application & Interview Tracker — 5-Tab Excel & Google Sheets Spreadsheet (Application Log, Interview Log & Career Dashboard)",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "5 tabs · Excel & Google Sheets · 401 formulas",
+      "desc": "Five connected tabs for running a focused job search: a dashboard of applications sent, response rate, interviews logged, offers, average interview rating and average days to a first reply with two charts; a 50-role applications log; a 30-round interview log with a 1–5 rating; follow-ups and contacts that flag who is due; and a setup and resources tab with ten dropdown lists, STAR story prompts and questions to ask the interviewer. Excel and Google Sheets, no macros.",
+      "thumbnail": "assets/thumbs/p30.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/SVQDb"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4649697663/job-application-interview-tracker-job"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dhdr3zhnRSH/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741775975/"
+        }
+      ]
+    },
     {
       "id": "content-calendar-social-media-planner-2027",
       "title": "2027 Content Calendar & Social Media Planner — 5-Tab Excel & Google Sheets Spreadsheet (Post Planner, Analytics Tracker & Hashtag Bank)",
