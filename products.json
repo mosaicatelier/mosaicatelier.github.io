@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "currency": "USD",
   "categories": [
     "All",
@@ -9,6 +9,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "meal-planner-grocery-pantry-tracker-2027",
+      "title": "2027 Meal Planner, Grocery List & Pantry Tracker — 5-Tab Excel & Google Sheets Spreadsheet (Weekly Meal Plan, Recipe Bank, Grocery List & Pantry)",
+      "category": "Planners & Notion",
+      "price": "US$7.90",
+      "priceValue": 7.9,
+      "meta": "5 tabs · Excel & Google Sheets · 406 formulas",
+      "desc": "Five connected tabs that run a week of meals: a dashboard of weekly and monthly spend against budget, meals cooked, weekly completion and pantry alerts with two charts and a Use First list; a seven-day meal plan of 28 dropdown slots that price themselves from the Recipe Bank; a 24-recipe bank with cost per serving, prep time, calories and protein; a 32-line grocery list in seven categories with ticks and estimated vs actual prices; and a pantry of 30 items that flips to OK, Low, Expiring Soon or Restock. Excel and Google Sheets, no macros.",
+      "thumbnail": "assets/thumbs/p31.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/6wleI"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4651242306/meal-planner-grocery-list-spreadsheet"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dhi1683k3jp/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741873376/"
+        }
+      ]
+    },
     {
       "id": "job-application-interview-tracker-2027",
       "title": "Job Application & Interview Tracker — 5-Tab Excel & Google Sheets Spreadsheet (Application Log, Interview Log & Career Dashboard)",
