@@ -11,7 +11,7 @@ Live at **https://mosaicatelier.github.io/**
 | --- | --- |
 | `index.html` | The page: brand header, channel links, showcase grid, footer with GA4 (`G-LKSRYRY6L3`). |
 | `products.json` | The collection. The grid is rendered from this file — no HTML edit needed. |
-| `assets/thumbs/` | 600px-wide JPEG thumbnails, one per product (`p01`…`p34`). |
+| `assets/thumbs/` | 600px-wide JPEG thumbnails, one per product (`p01`…`p35`). |
 | `assets/arch-emblem.png` | The arch emblem used in the header, footer and as the placeholder art — cropped from Sangho's original artwork, navy background removed, `MA` monogram set into the sage disc. |
 | `assets/arch-emblem.svg` | The earlier, hand-built arch emblem — no longer used by the page, kept for reference. |
 | `assets/favicon.svg` | Favicon. |

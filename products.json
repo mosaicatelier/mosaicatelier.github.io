@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "currency": "USD",
   "categories": [
     "All",
@@ -10,6 +10,34 @@
     "Freebies"
   ],
   "products": [
+    {
+      "id": "seollal-postcard-set-2027",
+      "title": "Seollal Postcard Set — 10 Korean New Year Postcards, Message Back & 4 Sebaetdon Envelopes",
+      "category": "Stickers & Cards",
+      "price": "US$5.90",
+      "priceValue": 5.9,
+      "meta": "10 postcards + 1 back + 4 envelopes · A4 & US Letter PDF · 300 DPI",
+      "desc": "A modern minhwa Seollal set: ten 5 × 7 in Korean New Year postcard fronts, a printed message back and four sebaetdon money-envelope templates to cut, fold and seal. 300 DPI JPGs plus duplex-ready print PDFs for A4 and US Letter, with a two-page print guide. Artwork is generated with an AI generator, then composed, typeset and prepared in-house.",
+      "thumbnail": "assets/thumbs/p35.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/A4leJ"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4652760862/korean-seollal-postcards-printable-lunar"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dhn_-PrHVRd/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741971747/"
+        }
+      ]
+    },
     {
       "id": "busan-pocket-travel-kit-2027",
       "title": "Busan Pocket Travel Kit 2027 — 3-Day Local Itinerary + 16 Point-and-Show Cards",
