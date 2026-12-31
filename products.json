@@ -1,14 +1,71 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "currency": "USD",
   "categories": [
     "All",
     "Planners & Notion",
     "PPT & Brand Kits",
     "Stickers & Cards",
+    "Wall Art & Prints",
     "Freebies"
   ],
   "products": [
+    {
+      "id": "hangul-chart-printable-set-of-2",
+      "title": "Hangul Chart Printable Set of 2 — Korean Alphabet Posters (Consonants & Vowels, 5 Ratios, 300 DPI)",
+      "category": "Wall Art & Prints",
+      "price": "US$6.90",
+      "priceValue": 6.9,
+      "meta": "2 charts + cheat sheet · 5 ratios · 300 DPI JPG",
+      "desc": "Two editorial Hangul wall charts in royal ink and brass on warm hanji paper — 19 consonants and double consonants, and 21 vowels and compound vowels, each with its Korean name, the official Romanisation, an IPA sound, a plain-English hint and an everyday example word. Includes a two-page printable cheat sheet PDF and ten 300 DPI JPGs across five print ratios. Hand-typeset from licensed typefaces, with no AI-generated artwork.",
+      "thumbnail": "assets/thumbs/p32.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/h1cs9"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4652342077/hangul-chart-printable-set-of-2-korean"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/DhmdkihnR2a/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741941144/"
+        }
+      ]
+    },
+    {
+      "id": "busan-coast-wall-art-set-of-6",
+      "title": "Busan Coast Wall Art — Set of 6 South Korea Travel Posters (5 Ratios, 300 DPI)",
+      "category": "Wall Art & Prints",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "6 posters · 5 ratios · 300 DPI JPG",
+      "desc": "Six illustrated corners of Busan in one calm coastal palette — Gwangan Bridge at twilight, the Blueline Haeundae sea train, Gamcheon Culture Village, Huinnyeoul Village, Jagalchi harbour and Yeongdo Lighthouse. Thirty print-ready 300 DPI JPGs across five print ratios, lettered in English and Korean, with a two-page print guide. The illustrations were made with an AI image generator, then typeset and composed by hand.",
+      "thumbnail": "assets/thumbs/p33.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/6rznQ"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4652340310/busan-wall-art-set-of-6-south-korea"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dhmd3hlHXJl/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741941194/"
+        }
+      ]
+    },
     {
       "id": "meal-planner-grocery-pantry-tracker-2027",
       "title": "2027 Meal Planner, Grocery List & Pantry Tracker — 5-Tab Excel & Google Sheets Spreadsheet (Weekly Meal Plan, Recipe Bank, Grocery List & Pantry)",
