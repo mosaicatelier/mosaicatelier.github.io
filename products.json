@@ -11,6 +11,34 @@
   ],
   "products": [
     {
+      "id": "busan-pocket-travel-kit-2027",
+      "title": "Busan Pocket Travel Kit 2027 — 3-Day Local Itinerary + 16 Point-and-Show Cards",
+      "category": "Planners & Notion",
+      "price": "US$9.90",
+      "priceValue": 9.9,
+      "meta": "24-page guide + 16 cards · A4 & US Letter PDF",
+      "desc": "A printable Busan guide written from Gwangalli: a 24-page, three-day local itinerary with all 2027 public holidays, metro exits, 60 Korean place names for Naver Map, a food decoder and 36 phrases, plus 16 cut-out point-and-show cards for taxis, allergies and menus. A4 and US Letter PDFs, typeset by hand with no AI-generated text or images.",
+      "thumbnail": "assets/thumbs/p34.jpg",
+      "links": [
+        {
+          "label": "Payhip",
+          "url": "https://payhip.com/b/SFmPG"
+        },
+        {
+          "label": "Etsy",
+          "url": "https://www.etsy.com/listing/4652388111/busan-travel-guide-2027-printable-3-day"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/p/Dhmld6WnW5N/"
+        },
+        {
+          "label": "Pinterest",
+          "url": "https://www.pinterest.com/pin/247838785741943362/"
+        }
+      ]
+    },
+    {
       "id": "hangul-chart-printable-set-of-2",
       "title": "Hangul Chart Printable Set of 2 — Korean Alphabet Posters (Consonants & Vowels, 5 Ratios, 300 DPI)",
       "category": "Wall Art & Prints",
